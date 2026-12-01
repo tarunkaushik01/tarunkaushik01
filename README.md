@@ -32,5 +32,5 @@ database performance.
 
 ### Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/tarunkaushik123
+- Email: kaushiktarun963@gmail.com
