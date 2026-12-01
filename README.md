@@ -27,8 +27,6 @@ database performance.
 ### Featured Projects
 
 - FinanceTool – Full-stack invoice and financial management application
-- [Project 2](YOUR_REPOSITORY_LINK) – Short project description
-- [Project 3](YOUR_REPOSITORY_LINK) – Short project description
 
 ### Connect With Me
 
